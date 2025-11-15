@@ -1,0 +1,1 @@
+The scripts in this file were the result of asking AI to write scripts to find files containing X pattern or find X pattern and replace with Y patterns

@@ -1,0 +1,1 @@
+This is a simple collection of working with AI ideas, code snippets, scripts from asking ai to write scripts, SDK examples, etc.
